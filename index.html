@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App</title>
+   
+   <link rel="stylesheet" href="text.css" >
+
+</head>
+<body>
+  <div class="background" id="background"></div>
+  <div id="character"></div>
+  <main class="app">
+    <div class="card">
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+        <h1>Weather Today</h1>
+        <button class="themeToggle" id="themeToggle">Toggle Theme</button>
+      </div>
+      <p class="muted">Enter a city or coordinates</p>
+      <div class="row">
+        <div class="field"><input id="locationInput" type="text" placeholder="Search location..." /></div>
+        <button id="searchBtn">Get Weather</button>
+        <div class="unitToggle">
+          <button id="cBtn" class="active">°C</button>
+          <button id="fBtn">°F</button>
+        </div>
+      </div>
+
+      <div id="error" class="muted"></div>
+      <section id="result" class="result">
+        <div>
+          <h2 id="locName">—</h2>
+          <p class="muted" id="locTime">—</p>
+        </div>
+        <div>
+          <p id="condText">—</p>
+          <img id="icon" alt="" />
+          <h3 id="temp">—</h3>
+        </div>
+        <div class="forecast" id="forecast"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
